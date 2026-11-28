@@ -1,4 +1,4 @@
-# 🎬 PrimePlay — Prime Video Clone
+# 🎬 MyPlay — Prime Video Clone
 
 A full-stack OTT streaming platform built with **React + Vite**, **Node.js/Express**, and **MongoDB Atlas**.
 
