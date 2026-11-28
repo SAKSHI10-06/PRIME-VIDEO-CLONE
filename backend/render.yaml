@@ -1,7 +1,7 @@
 # Render deployment configuration
 services:
   - type: web
-    name: primeplay-backend
+    name: MyPlay-backend
     env: node
     buildCommand: npm install
     startCommand: node server.js

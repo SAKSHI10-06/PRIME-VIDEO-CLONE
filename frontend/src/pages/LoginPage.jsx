@@ -35,7 +35,7 @@ export default function LoginPage() {
       <div className="w-full max-w-md">
         <Link to="/" className="flex items-center justify-center gap-2 mb-10">
           <Play className="w-8 h-8 text-prime fill-prime" />
-          <span className="text-3xl font-black text-white">Prime<span className="text-prime">Play</span></span>
+          <span className="text-3xl font-black text-white">My<span className="text-prime">Play</span></span>
         </Link>
 
         <div className="bg-navy-800/80 backdrop-blur-sm border border-white/10 rounded-2xl p-8 shadow-2xl">

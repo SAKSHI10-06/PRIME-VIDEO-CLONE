@@ -1,7 +1,7 @@
 services:
   # ── Backend Web Service ──────────────────────────────────────────
   - type: web
-    name: primeplay-backend
+    name: MyPlay-backend
     runtime: node
     rootDir: backend
     buildCommand: npm install
@@ -22,7 +22,7 @@ services:
 
   # ── Frontend Static Site ─────────────────────────────────────────
   - type: web
-    name: primeplay-frontend
+    name: MyPlay-frontend
     runtime: static
     rootDir: frontend
     buildCommand: npm install && npm run build

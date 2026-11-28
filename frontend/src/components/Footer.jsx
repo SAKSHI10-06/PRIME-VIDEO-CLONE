@@ -10,7 +10,7 @@ export default function Footer() {
           <div className="col-span-2 md:col-span-1">
             <Link to="/" className="flex items-center gap-2 mb-4">
               <Play className="w-6 h-6 text-prime fill-prime" />
-              <span className="text-xl font-black text-white">Prime<span className="text-prime">Play</span></span>
+              <span className="text-xl font-black text-white">My<span className="text-prime">Play</span></span>
             </Link>
             <p className="text-gray-500 text-sm leading-relaxed">Your premium destination for movies, TV shows, and original content.</p>
             <div className="flex gap-3 mt-5">
@@ -52,7 +52,7 @@ export default function Footer() {
         </div>
 
         <div className="border-t border-white/5 pt-6 flex flex-col md:flex-row items-center justify-between gap-3">
-          <p className="text-gray-600 text-sm">© 2024 PrimePlay. Built for educational purposes.</p>
+          <p className="text-gray-600 text-sm">© 2024 MyPlay. Built for educational purposes.</p>
           <p className="text-gray-600 text-xs">Video content provided by open-source sample files. Movie metadata © TMDB.</p>
         </div>
       </div>

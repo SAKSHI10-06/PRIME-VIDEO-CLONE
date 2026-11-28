@@ -10,7 +10,7 @@ const api = axios.create({
 
 // Attach JWT token
 api.interceptors.request.use((config) => {
-  const token = localStorage.getItem('primeplay_token');
+  const token = localStorage.getItem('MyPlay_token');
   if (token) config.headers.Authorization = `Bearer ${token}`;
   return config;
 });
@@ -20,8 +20,8 @@ api.interceptors.response.use(
   (res) => res,
   (err) => {
     if (err.response?.status === 401) {
-      localStorage.removeItem('primeplay_token');
-      localStorage.removeItem('primeplay_user');
+      localStorage.removeItem('MyPlay_token');
+      localStorage.removeItem('MyPlay_user');
       window.dispatchEvent(new Event('auth:logout'));
     }
     return Promise.reject(err);

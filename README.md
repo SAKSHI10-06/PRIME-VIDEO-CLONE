@@ -59,7 +59,7 @@ PRIME VIDEO CLONE/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/YOUR_USERNAME/primeplay.git
+git clone https://github.com/YOUR_USERNAME/MyPlay.git
 cd "PRIME VIDEO CLONE"
 ```
 
@@ -76,7 +76,7 @@ Create your `.env` file (copy from `.env.example`):
 
 ```env
 PORT=5000
-MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/primeplay
+MONGODB_URI=mongodb+srv://<username>:<password>@cluster.mongodb.net/MyPlay
 JWT_SECRET=your_super_secret_key_here
 TMDB_API_KEY=your_tmdb_api_key_here
 CLIENT_URL=http://localhost:5173
@@ -134,8 +134,8 @@ Both **backend** and **frontend** are deployed on Render.
 ```bash
 git init
 git add .
-git commit -m "Initial commit — PrimePlay"
-git remote add origin https://github.com/YOUR_USERNAME/primeplay.git
+git commit -m "Initial commit — MyPlay"
+git remote add origin https://github.com/YOUR_USERNAME/MyPlay.git
 git push -u origin main
 ```
 
@@ -151,7 +151,7 @@ git push -u origin main
 
 | Setting | Value |
 |---------|-------|
-| **Name** | `primeplay-backend` |
+| **Name** | `MyPlay-backend` |
 | **Root Directory** | `backend` |
 | **Environment** | `Node` |
 | **Build Command** | `npm install` |
@@ -169,7 +169,7 @@ git push -u origin main
 | `CLIENT_URL` | your frontend Render URL (add after frontend deploy) |
 
 5. Click **Create Web Service**
-6. Copy the backend URL (e.g., `https://primeplay-backend.onrender.com`)
+6. Copy the backend URL (e.g., `https://MyPlay-backend.onrender.com`)
 
 ---
 
@@ -181,7 +181,7 @@ git push -u origin main
 
 | Setting | Value |
 |---------|-------|
-| **Name** | `primeplay-frontend` |
+| **Name** | `MyPlay-frontend` |
 | **Root Directory** | `frontend` |
 | **Build Command** | `npm install && npm run build` |
 | **Publish Directory** | `dist` |
@@ -190,7 +190,7 @@ git push -u origin main
 
 | Key | Value |
 |-----|-------|
-| `VITE_API_URL` | `https://primeplay-backend.onrender.com/api` |
+| `VITE_API_URL` | `https://MyPlay-backend.onrender.com/api` |
 
 5. Add **Redirect/Rewrite Rule** for SPA routing:
 
@@ -199,7 +199,7 @@ git push -u origin main
 | `/*` | `/index.html` | Rewrite |
 
 6. Click **Create Static Site**
-7. Copy the frontend URL (e.g., `https://primeplay-frontend.onrender.com`)
+7. Copy the frontend URL (e.g., `https://MyPlay-frontend.onrender.com`)
 
 ---
 
@@ -208,7 +208,7 @@ git push -u origin main
 Go back to your **backend** web service on Render → **Environment** → update:
 
 ```
-CLIENT_URL=https://primeplay-frontend.onrender.com
+CLIENT_URL=https://MyPlay-frontend.onrender.com
 ```
 
 Then click **Save Changes** (auto-redeploys).

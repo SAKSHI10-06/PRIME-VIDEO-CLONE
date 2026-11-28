@@ -55,7 +55,7 @@ export default function Navbar() {
           <Link to="/" className="flex items-center gap-2 flex-shrink-0">
             <div className="flex items-center gap-1">
               <Play className="w-7 h-7 text-prime fill-prime" />
-              <span className="text-xl md:text-2xl font-bold text-white">Prime<span className="text-prime">Play</span></span>
+              <span className="text-xl md:text-2xl font-bold text-white">My<span className="text-prime">Play</span></span>
             </div>
           </Link>
 

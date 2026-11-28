@@ -5,9 +5,9 @@ const AuthContext = createContext(null);
 
 export const AuthProvider = ({ children }) => {
   const [user, setUser] = useState(() => {
-    try { return JSON.parse(localStorage.getItem('primeplay_user')); } catch { return null; }
+    try { return JSON.parse(localStorage.getItem('MyPlay_user')); } catch { return null; }
   });
-  const [token, setToken] = useState(() => localStorage.getItem('primeplay_token'));
+  const [token, setToken] = useState(() => localStorage.getItem('MyPlay_token'));
   const [watchlist, setWatchlist] = useState([]);
   const [history, setHistory] = useState([]);
   const [loading, setLoading] = useState(true);
@@ -15,8 +15,8 @@ export const AuthProvider = ({ children }) => {
   const saveAuth = (userData, tokenData) => {
     setUser(userData);
     setToken(tokenData);
-    localStorage.setItem('primeplay_user', JSON.stringify(userData));
-    localStorage.setItem('primeplay_token', tokenData);
+    localStorage.setItem('MyPlay_user', JSON.stringify(userData));
+    localStorage.setItem('MyPlay_token', tokenData);
   };
 
   const logout = useCallback(() => {
@@ -24,8 +24,8 @@ export const AuthProvider = ({ children }) => {
     setToken(null);
     setWatchlist([]);
     setHistory([]);
-    localStorage.removeItem('primeplay_user');
-    localStorage.removeItem('primeplay_token');
+    localStorage.removeItem('MyPlay_user');
+    localStorage.removeItem('MyPlay_token');
   }, []);
 
   // Listen for 401 global logout
@@ -41,7 +41,7 @@ export const AuthProvider = ({ children }) => {
         try {
           const res = await authService.getMe();
           setUser(res.data.user);
-          localStorage.setItem('primeplay_user', JSON.stringify(res.data.user));
+          localStorage.setItem('MyPlay_user', JSON.stringify(res.data.user));
         } catch {
           logout();
         }
@@ -75,7 +75,7 @@ export const AuthProvider = ({ children }) => {
 
   const updateUser = (userData) => {
     setUser(userData);
-    localStorage.setItem('primeplay_user', JSON.stringify(userData));
+    localStorage.setItem('MyPlay_user', JSON.stringify(userData));
   };
 
   const addToWatchlist = async (movie) => {

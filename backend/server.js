@@ -40,7 +40,7 @@ const authLimiter = rateLimit({
 
 // Health check
 app.get('/api/health', (req, res) => {
-  res.json({ success: true, message: 'PrimePlay API is running 🎬', timestamp: new Date().toISOString(), environment: process.env.NODE_ENV });
+  res.json({ success: true, message: 'MyPlay API is running 🎬', timestamp: new Date().toISOString(), environment: process.env.NODE_ENV });
 });
 
 // Routes
@@ -58,6 +58,6 @@ app.use((req, res) => res.status(404).json({ success: false, message: `Route ${r
 app.use(errorHandler);
 
 const PORT = process.env.PORT || 5000;
-app.listen(PORT, () => console.log(`🚀 PrimePlay API running on port ${PORT} [${process.env.NODE_ENV || 'development'}]`));
+app.listen(PORT, () => console.log(`🚀 MyPlay API running on port ${PORT} [${process.env.NODE_ENV || 'development'}]`));
 
 module.exports = app;
